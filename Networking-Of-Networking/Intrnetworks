@@ -4,7 +4,7 @@ What Happens When You Type a Website into Your Phone and Press Go?
 
 Part of my cybersecurity learning journey (Google Cybersecurity Certificate, Course 3: Networks and Network Security).
 
-You open your browser, type example.com, and tap Go. A second later, the page appears. In that second, your phone, several networks, and at least one server exchange dozens of messages. This write-up walks through each step and points out where security matters. net2.jpg
+You open your browser, type example.com, and tap Go. A second later, the page appears. In that second, your phone, several networks, and at least one server exchange dozens of messages. This write-up walks through each step and points out where security matters. ./net2.jpg
 
 1. You type the URL and press Go
 
@@ -24,7 +24,7 @@ The phone sends data over Wi-Fi or cellular (4G/5G). Wi-Fi traffic goes to your 
 
 4. DNS turns the name into an IP address
 
-Computers route traffic by IP address, not by name. The phone asks a DNS server to translate example.com into something like 93.184.216.34. net3.jpg
+Computers route traffic by IP address, not by name. The phone asks a DNS server to translate example.com into something like 93.184.216.34. ./net3.jpg
 
 
 🔐 Security note: DNS was designed without encryption. Attackers can attempt DNS spoofing/poisoning to send you to a fake site. Encrypted DNS (DoH/DoT) helps reduce this.
@@ -33,4 +33,4 @@ Computers route traffic by IP address, not by name. The phone asks a DNS server 
 
 With the IP address in hand, the phone opens a reliable connection to the server on port 443 (HTTPS), or port 80 for plain HTTP.
 
-net4.jpg
+./net4.jpg
