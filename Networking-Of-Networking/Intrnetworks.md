@@ -31,4 +31,5 @@ Computers route traffic by IP address, not by name. The phone asks a DNS server 
 5. TCP three-way handshake
 
 With the IP address in hand, the phone opens a reliable connection to the server on port 443 (HTTPS), or port 80 for plain HTTP.
-![TCP Three-Way Handshake](./net4.JPG)
+![TCP Three-Way Handshake](./net4.JPG)  
+
