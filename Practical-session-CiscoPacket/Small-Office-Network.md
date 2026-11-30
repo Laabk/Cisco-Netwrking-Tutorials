@@ -1,7 +1,7 @@
 Subnetting and Inter-Department Connectivity in Cisco Packet Tracer
 
 
-![DNS Networking Diagram](../packets1.JPG)
+![Subnetting task](../Networking-Of-Networking/packets1.JPG)
 
 Part of my cybersecurity and networking learning journey.
 
@@ -27,7 +27,7 @@ Borrowing 1 bit from the host portion of the default Class C mask (/24) gives a 
 
 Each subnet has 2^7 = 128 addresses, of which 126 are usable for devices (minus the network and broadcast addresses).
 
-![DNS Networking Diagram](../packets2.JPG)
+![Networking-Of-Networking](../Networking-Of-Networking/packets2.JPG)
 
 	Accounts	Delivery
 Subnet mask	255.255.255.128 (/25)	255.255.255.128 (/25)
@@ -61,7 +61,7 @@ Step 3: Configuration
 Router interfaces (default gateways)
 Each router interface acts as the default gateway for its subnet. I used the first usable address in each subnet.
 
-![DNS Networking Diagram](../pck3.JPG)
+![Networking-Of-Networking](../Networking-Of-Networking/pck3.JPG)
 
 Interface	IP address	Subnet mask	Role
 Gi0/0	192.168.40.1	255.255.255.128	Gateway for Accounts
@@ -145,4 +145,4 @@ Add DHCP so devices get addresses automatically
 Add a VLAN-based design with router-on-a-stick
 Test with traceroute (tracert) to see the router hop directly
 
-![DNS Networking Diagram](../sub1.JPG)
+![Networking-Of-Networking](../Networking-Of-Networking/sub1.JPG)
