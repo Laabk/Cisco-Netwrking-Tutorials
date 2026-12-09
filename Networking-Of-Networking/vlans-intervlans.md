@@ -8,7 +8,7 @@
 
 XYZ Company is a fast-growing food buying and selling business based in Eastern Australia, with over 2 million customers globally. They're opening a new branch near the village of **Bonalbo**, and the branch network has to run **separately from the HQ network**.
 
-![Project brief](images/brief.JPG)
+![Project brief](/pac1.JPG)
 *The scenario given to me: the requirements are listed a) to f) in the image above.*
 
 The requirements, in plain English:
@@ -28,7 +28,7 @@ The ISP gave us the base network **192.168.1.0**, and my job was to carve it up 
 
 ## 🗺️ The Topology
 
-![Network topology](images/topology.JPG)
+![Network topology](/vlan1.JPG)
 *The full design in Packet Tracer: one router, one switch in the middle, three VLAN zones around it.*
 
 Everything hangs off **Switch0** in the centre, and **Router0** sits above it, connecting the VLANs together.
@@ -59,7 +59,7 @@ A branch this small will never need more than 62 hosts per department, so this k
 
 ## ⌨️ Configuring the Switch (and the typos that taught me things)
 
-![Switch0 CLI](images/switch-cli.JPG)
+![Switch0 CLI](/vlans.JPG)
 *The Switch0 CLI where I assigned ports to VLAN 10. Yes, you can see my mistakes. 😅*
 
 Here's what actually happened in the terminal:
